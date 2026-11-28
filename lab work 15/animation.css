@@ -1,0 +1,41 @@
+
+body {
+    background-color: #f0f0f0;
+    text-align: center;
+    font-family: Arial;
+}
+
+h2 {
+    color: blue;
+    margin-top: 40px;
+}
+
+.circle {
+    width: 200px;
+    height: 200px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin: 100px auto;
+    position: relative;
+}
+
+.box {
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    position: absolute;
+    top: -20px;
+    left: 80px;
+    animation: rotate 4s linear infinite;
+    transform-origin: 20px 120px;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
